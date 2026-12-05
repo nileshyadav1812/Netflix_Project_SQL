@@ -1,4 +1,4 @@
--- 15 Business Problems & Solutions
+-- 15 Business Problems 
 1. Count the number of Movies vs TV Shows
 2. Find the most common rating for movies and TV shows
 3. List all movies released in a specific year (e.g., 2020)
