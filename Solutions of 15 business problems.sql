@@ -1,4 +1,4 @@
------- Netflix project
+------ Netflix project Data Analysis using SQL
 CREATE TABLE netflix
 (
 	show_id	VARCHAR(5),
@@ -196,3 +196,5 @@ SELECT
     COUNT(*) AS total_content
 FROM new_table
 GROUP BY category;
+
+-- End of Project
